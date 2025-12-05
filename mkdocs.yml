@@ -1,0 +1,53 @@
+site_name: Statistics & Probability Notebooks
+site_description: A collection of Python notebooks covering statistics and probability theory
+site_author: Your Name
+
+theme:
+  name: material
+  logo: rho_lall_logo_.png
+  favicon: rho_lall_logo_.png
+  palette:
+    primary: indigo
+    accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+  - mkdocs-jupyter:
+      include_source: True
+      execute: False
+
+nav:
+  - Home: index.md
+  - Fundamentals:
+      - Statistics Basics: 01 - Rho - Statistics Basics.ipynb
+      - Probability: 02 - Rho - Probability.ipynb
+      - Poker: 03 - Rho - Poker.ipynb
+      - Probability Problems: 04 - Rho - Probability Problems.ipynb
+  - Discrete Distributions:
+      - Discrete Uniform: 05 - Rho - Discrete Uniform Distribution.ipynb
+      - Binomial: 06 - Rho - Binomial Distribution.ipynb
+      - Geometric: 07 - Rho - Geometric Distribution.ipynb
+      - Negative Binomial: 08 - Rho - Negative Binomial Distribution.ipynb
+      - HyperGeometric: 09 - Rho - HyperGeometric Distribution.ipynb
+      - Poisson: 10 - Rho - Poisson Distribution.ipynb
+  - Advanced:
+      - Choosing Distribution Models: 11 - Rho - Choosing Between Discrete Distribution Models.ipynb
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+  - admonition
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
